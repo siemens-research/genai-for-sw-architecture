@@ -1,0 +1,25 @@
+nbformat == 5.10.4
+# AST == 0.0.2
+# pip install tokenize
+# llama3 
+# accelerate == 1.1.1
+# bitsandbytes == 0.42.0
+# transformers == 4.46.2
+##
+python-dotenv == 1.0.1
+
+# siemens
+openai == 1.58.1
+
+# Langchain
+langchain == 0.3.14
+langchain-community == 0.3.14
+langgraph
+langchain-openai 
+langchain-experimental
+matplotlib
+networkx
+#eval
+# pylint == 3.0.4
+# nbqa
+# radon

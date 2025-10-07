@@ -1,0 +1,8 @@
+__pycache__
+.DS_Store
+data/*
+dumps/*
+MASA_output
+output/*
+openai_key.py
+.env
